@@ -1,0 +1,11 @@
+{
+  "name": "shopify-trial-cost",
+  "version": "1.0.0",
+  "description": "Month-by-month Shopify plan cost under the three starter offers (public 3-month $1 rate, AI-tool 4-month trial billed from the month you choose a plan, 1MBB 6-month rate). Zero dependencies.",
+  "type": "module",
+  "main": "trial-cost.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}
